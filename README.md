@@ -18,7 +18,7 @@ I build **fast, local-first AI software** — from native C++/Qt desktop studios
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[hearth](https://github.com/eirocha/hearth)** | Native Linux/Omarchy LLM character & roleplay studio with streaming backends, v2/v3 character cards, lorebooks, local vector RAG, voice/image pipelines, and headless CLI. | `C++17` `Qt Quick` `SQLite` `llama.cpp` |
+| **[hearth](https://github.com/eirocha/hearth)** | Native Linux/Omarchy local LLM persona & interactive storytelling studio with streaming backends, v2/v3 character cards, lorebooks, local vector RAG, voice/image pipelines, and headless CLI. | `C++17` `Qt Quick` `SQLite` `llama.cpp` |
 | **[lfm3-kit](https://github.com/eirocha/lfm3-kit)** | Single-source scaffolding kit for local 2B-parameter LLM tutors paired with deterministic external RAG (BM25 + embeddings) and reproducible evaluation benchmarks. | `Python` `llama.cpp` `RAG` `Benchmarks` |
 
 ### Core Focus
